@@ -1,7 +1,7 @@
 from google import genai
 import time
 
-client = genai.Client(api_key="AIzaSyBUCaP5S6VnXIMf6OTBEN56eaNv1i4b4XU")
+client = genai.Client(api_key="")
 
 # Create chat session
 chat = client.chats.create(
