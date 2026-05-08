@@ -2,7 +2,7 @@
 // CONFIGURATION
 // ===============================
 
-const API_KEY = "AIzaSyAbYXpHvaN5YLKfF7lt1og-nqZD6LSbM9w";
+const API_KEY = "";
 
 const MODEL_NAME = "gemini-3-flash-preview";
 
